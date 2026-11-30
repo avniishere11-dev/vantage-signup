@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vantage Markets Trading Access & Onboarding | Independent Affiliate Portal India</title>
+  <meta name="description" content="Access institutional-grade multi-asset trading infrastructure via Vantage. Compare Standard STP & Raw ECN accounts, MT4/MT5 platforms, and request free onboarding assistance." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070B14',
+              900: '#0B1120',
+              800: '#111827',
+              700: '#1E293B',
+            },
+            vantage: {
+              orange: '#E35728',
+              orangeHover: '#C8461B',
+              gold: '#F59E0B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0B1120;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+    .glass-card {
+      background: rgba(17, 24, 39, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .hero-glow {
+      background: radial-gradient(circle at 70% 20%, rgba(227, 87, 40, 0.16), transparent 45%),
+                  radial-gradient(circle at 20% 80%, rgba(245, 158, 11, 0.09), transparent 45%);
+    }
+    /* Custom scrollbar for policy modals */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B1120;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-vantage-orange selection:text-white">
+
+  <!-- TOP GOOGLE ADS COMPLIANCE & RISK WARNING BAR -->
+  <div class="bg-slate-950 border-b border-slate-800/90 text-xs text-slate-300 py-2.5 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-2 text-center md:text-left">
+      <p class="leading-relaxed">
+        <span class="inline-block px-2 py-0.5 rounded bg-amber-500/15 text-amber-400 font-semibold mr-1.5">RISK WARNING</span>
+        Trading leveraged derivatives and CFDs carries a high level of risk and may not be suitable for all investors. You could lose more than your initial deposit.
+      </p>
+      <p class="text-slate-400 shrink-0">
+        <span class="text-slate-200 font-medium">Affiliate Disclosure:</span> Independent Partner Portal (Not Official Vantage Corporate Site).
+      </p>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-navy-900/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-vantage-orange to-amber-500 flex items-center justify-center shadow-lg shadow-vantage-orange/20">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-display font-bold text-lg tracking-tight text-white">Vantage<span class="text-vantage-orange">Access</span></span>
+            <span class="text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 font-semibold">Partner IN</span>
+          </div>
+          <p class="text-[11px] text-slate-400 leading-none mt-0.5">Independent Introducing Partner</p>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#features" class="hover:text-white transition-colors">Platforms & Tools</a>
+        <a href="#accounts" class="hover:text-white transition-colors">Account Types</a>
+        <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+        <button type="button" onclick="openPolicyModal('risk')" class="hover:text-amber-400 transition-colors">Risk Disclosure</button>
+        <button type="button" onclick="openPolicyModal('privacy')" class="hover:text-white transition-colors">Privacy Policy</button>
+      </nav>
+
+      <!-- Header CTA Button -->
+      <div class="flex items-center gap-3">
+        <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+           target="_blank"
+           rel="noopener noreferrer sponsored"
+           class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-vantage-orange hover:bg-vantage-orangeHover text-white font-semibold text-sm shadow-lg shadow-vantage-orange/25 transition-all transform hover:-translate-y-0.5">
+          <span>Open Live Account</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH LEAD CAPTURE FORM -->
+  <section class="relative hero-glow pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700/80 text-xs font-medium text-amber-300">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Official Partner Invite Code: <strong class="text-white font-mono">kG7AN9yd</strong></span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[52px] font-extrabold tracking-tight text-white leading-[1.12]">
+            Institutional-Grade <span class="text-transparent bg-clip-text bg-gradient-to-r from-vantage-orange to-amber-400">Multi-Asset Trading</span> Infrastructure
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            Register through our verified Vantage affiliate portal to access MetaTrader 4, MetaTrader 5, TradingView integration, raw ECN liquidity from 0.0 pips, and dedicated 1-on-1 onboarding assistance.
+          </p>
+
+          <!-- Key Trust & Platform Metrics -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-navy-800/70 border border-slate-800">
+              <div class="text-2xl font-display font-bold text-white">0.0 Pips</div>
+              <div class="text-xs text-slate-400 mt-1">Raw ECN Spreads Available*</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-navy-800/70 border border-slate-800">
+              <div class="text-2xl font-display font-bold text-white">1,000+</div>
+              <div class="text-xs text-slate-400 mt-1">Global CFD Instruments</div>
+            </div>
+            <div class="col-span-2 sm:col-span-1 p-4 rounded-2xl bg-navy-800/70 border border-slate-800">
+              <div class="text-2xl font-display font-bold text-white">MT4 / MT5</div>
+              <div class="text-xs text-slate-400 mt-1">Web, Desktop & Vantage App</div>
+            </div>
+          </div>
+
+          <!-- Primary Direct Signup CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+               target="_blank"
+               rel="noopener noreferrer sponsored"
+               class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-vantage-orange hover:bg-vantage-orangeHover text-white font-bold text-base shadow-xl shadow-vantage-orange/30 transition-all transform hover:-translate-y-0.5">
+              <span>Create Live Account Now</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+
+            <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+               target="_blank"
+               rel="noopener noreferrer sponsored"
+               class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-slate-800/90 hover:bg-slate-800 text-slate-100 border border-slate-700 font-semibold text-base transition-all">
+              <span>Try Free Demo / Live Portal</span>
+            </a>
+          </div>
+
+          <!-- Mandatory Transparency Note -->
+          <p class="text-xs text-slate-400 leading-relaxed">
+            *Spreads vary by market conditions and account type. Clicking "Create Live Account Now" redirects you to the official Vantage account registration page with affiliate tracking enabled.
+          </p>
+        </div>
+
+        <!-- Right Column: Lead Capture Form (Name & Phone -> Google Sheets) -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-2xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-vantage-orange via-amber-400 to-vantage-orange"></div>
+            
+            <div class="mb-6">
+              <span class="text-xs font-semibold uppercase tracking-wider text-vantage-orange">Free Onboarding Support</span>
+              <h2 class="font-display text-xl sm:text-2xl font-bold text-white mt-1">Request Account Setup Callback</h2>
+              <p class="text-sm text-slate-400 mt-1.5">
+                Need help with KYC verification, MT4/MT5 setup, or choosing an account type? Leave your details below.
+              </p>
+            </div>
+
+            <!-- Lead Form -->
+            <form id="leadCaptureForm" class="space-y-4" novalidate>
+              <!-- Full Name Field -->
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-slate-200 mb-1.5">Full Name <span class="text-vantage-orange">*</span></label>
+                <div class="relative">
+                  <input type="text"
+                         id="fullName"
+                         name="name"
+                         required
+                         placeholder="e.g., Rahul Sharma"
+                         class="w-full px-4 py-3 rounded-xl bg-navy-900/90 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-vantage-orange focus:border-transparent transition-all text-sm" />
+                </div>
+                <p id="nameError" class="hidden text-xs text-rose-400 mt-1">Please enter your full name (at least 2 characters).</p>
+              </div>
+
+              <!-- Indian Phone Number Field -->
+              <div>
+                <label for="phoneNumber" class="block text-sm font-medium text-slate-200 mb-1.5">Phone Number (WhatsApp / Call) <span class="text-vantage-orange">*</span></label>
+                <div class="flex rounded-xl overflow-hidden border border-slate-700 bg-navy-900/90 focus-within:ring-2 focus-within:ring-vantage-orange focus-within:border-transparent transition-all">
+                  <span class="inline-flex items-center px-3.5 bg-slate-800/80 text-slate-300 text-sm font-medium border-r border-slate-700 select-none">
+                    🇮🇳 +91
+                  </span>
+                  <input type="tel"
+                         id="phoneNumber"
+                         name="phone"
+                         required
+                         maxlength="10"
+                         inputmode="numeric"
+                         placeholder="9876543210"
+                         class="w-full px-4 py-3 bg-transparent text-white placeholder-slate-500 focus:outline-none text-sm" />
+                </div>
+                <p id="phoneError" class="hidden text-xs text-rose-400 mt-1">Please enter a valid 10-digit Indian mobile number.</p>
+              </div>
+
+              <!-- Google Ads Compliant Explicit Data Consent Checkbox -->
+              <div class="pt-1">
+                <label class="flex items-start gap-2.5 cursor-pointer select-none">
+                  <input type="checkbox"
+                         id="consentCheckbox"
+                         required
+                         class="mt-1 w-4 h-4 rounded border-slate-600 bg-navy-900 text-vantage-orange focus:ring-vantage-orange" />
+                  <span class="text-xs text-slate-400 leading-relaxed">
+                    I agree to receive onboarding assistance via call/WhatsApp and consent to the processing of my Name and Phone Number in accordance with the 
+                    <button type="button" onclick="openPolicyModal('privacy')" class="text-slate-200 underline hover:text-vantage-orange">Privacy Policy</button>.
+                  </span>
+                </label>
+                <p id="consentError" class="hidden text-xs text-rose-400 mt-1">Please check the consent box to proceed.</p>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit"
+                      id="submitLeadBtn"
+                      class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-vantage-orange to-amber-600 hover:from-vantage-orangeHover hover:to-amber-700 text-white font-bold text-sm sm:text-base shadow-lg shadow-vantage-orange/25 transition-all flex items-center justify-center gap-2">
+                <span id="submitBtnText">Request Free Callback & Setup Guide</span>
+                <svg id="submitSpinner" class="hidden animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                  <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                  <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Form Submission Success State -->
+            <div id="formSuccessBox" class="hidden text-center py-4 space-y-4">
+              <div class="w-14 h-14 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mx-auto">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-display text-lg font-bold text-white">Callback Request Received!</h3>
+                <p id="successSubtext" class="text-sm text-slate-300 mt-1">
+                  Thank you! Our onboarding team will reach out shortly. You can also proceed directly to open your Vantage account below:
+                </p>
+              </div>
+              <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+                 target="_blank"
+                 rel="noopener noreferrer sponsored"
+                 class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-vantage-orange hover:bg-vantage-orangeHover text-white font-bold text-sm shadow-lg shadow-vantage-orange/25 transition-all">
+                <span>Proceed to Vantage Account Signup</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <button type="button" onclick="resetLeadForm()" class="text-xs text-slate-400 hover:text-white underline">
+                Submit another inquiry
+              </button>
+            </div>
+
+            <!-- Direct Action Divider -->
+            <div class="mt-5 pt-4 border-t border-slate-800/90 flex items-center justify-between text-xs text-slate-400">
+              <span>Already ready to register?</span>
+              <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+                 target="_blank"
+                 rel="noopener noreferrer sponsored"
+                 class="text-amber-400 hover:text-amber-300 font-semibold inline-flex items-center gap-1">
+                <span>Direct Signup Link</span>
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY PLATFORM FEATURES & EXECUTION INFRASTRUCTURE -->
+  <section id="features" class="py-16 sm:py-24 bg-navy-950/60 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-xs font-semibold uppercase tracking-widest text-vantage-orange">Trading Ecosystem</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-2">Built for Precision, Transparency & Control</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3">
+          Access global financial markets with institutional liquidity feeds, robust risk management controls, and industry-standard trading terminals.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Feature 1 -->
+        <div class="p-6 rounded-2xl bg-navy-800/60 border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-vantage-orange/15 text-vantage-orange flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">MT4, MT5 & TradingView</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Execute trades seamlessly across MetaTrader 4, MetaTrader 5, WebTrader, TradingView charts, and the all-in-one Vantage mobile app.
+            </p>
+          </div>
+          <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+             target="_blank"
+             rel="noopener noreferrer sponsored"
+             class="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-vantage-orange hover:text-amber-400 transition-colors">
+            <span>Access Platforms</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="p-6 rounded-2xl bg-navy-800/60 border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Fiber-Optic Execution</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Equinix NY4 & LD4 data center infrastructure engineered for low-latency order routing and transparent institutional pricing.
+            </p>
+          </div>
+          <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+             target="_blank"
+             rel="noopener noreferrer sponsored"
+             class="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+            <span>Explore Execution</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="p-6 rounded-2xl bg-navy-800/60 border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Risk Management Suite</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Manage exposure proactively with Stop Loss, Take Profit, Trailing Stops, Negative Balance Protection, and customizable margin alerts.
+            </p>
+          </div>
+          <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+             target="_blank"
+             rel="noopener noreferrer sponsored"
+             class="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+            <span>Open Account</span>
+            <span>→</span>
+          </a>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="p-6 rounded-2xl bg-navy-800/60 border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Education & Market Analysis</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">
+              Access complimentary economic calendars, Trading Central technical insights, daily market briefings, and structured educational courses.
+            </p>
+          </div>
+          <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+             target="_blank"
+             rel="noopener noreferrer sponsored"
+             class="mt-6 inline-flex items-center gap-1.5 text-xs font-semibold text-sky-400 hover:text-sky-300 transition-colors">
+            <span>Get Started</span>
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCOUNT TYPES COMPARISON SECTION -->
+  <section id="accounts" class="py-16 sm:py-24 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-14">
+        <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">Account Options</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-2">Choose Your Preferred Trading Account</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3">
+          Select an account structure aligned with your trading methodology. All accounts include access to MT4, MT5, and the Vantage mobile application.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Standard STP -->
+        <div class="rounded-2xl bg-navy-800/70 border border-slate-800 p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-slate-700/70 text-slate-200 text-xs font-semibold">Zero Commission</span>
+              <span class="text-xs text-slate-400">STP Execution</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Standard STP</h3>
+            <p class="text-sm text-slate-400 mt-1">Designed for traders seeking straightforward, commission-free pricing.</p>
+            
+            <div class="my-6 py-4 border-y border-slate-800 flex items-baseline justify-between">
+              <span class="text-sm text-slate-400">Spreads From</span>
+              <span class="font-display text-2xl font-bold text-white">1.0 Pips</span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-300">
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>$0 Commission per trade</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>Minimum deposit from $50 USD</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>Full access to MT4, MT5 & Mobile App</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>Swap-free (Islamic) option available</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+             target="_blank"
+             rel="noopener noreferrer sponsored"
+             class="mt-8 w-full inline-flex items-center justify-center py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-sm transition-all">
+            Open Standard STP Account
+          </a>
+        </div>
+
+        <!-- Raw ECN (Most Popular) -->
+        <div class="rounded-2xl bg-gradient-to-b from-slate-800/95 to-navy-800 border-2 border-vantage-orange p-7 flex flex-col justify-between shadow-2xl shadow-vantage-orange/10 relative">
+          <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-vantage-orange text-white text-xs font-bold tracking-wide shadow">
+            MOST POPULAR
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-vantage-orange/20 text-vantage-orange text-xs font-semibold">Institutional Liquidity</span>
+              <span class="text-xs text-slate-300">ECN Execution</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Raw ECN</h3>
+            <p class="text-sm text-slate-300 mt-1">Direct institutional liquidity feeds built for active and algorithmic traders.</p>
+            
+            <div class="my-6 py-4 border-y border-slate-700/80 flex items-baseline justify-between">
+              <span class="text-sm text-slate-300">Spreads From</span>
+              <span class="font-display text-3xl font-extrabold text-amber-400">0.0 Pips</span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-center gap-2.5">
+                <span class="text-vantage-orange font-bold">✓</span>
+                <span>Raw interbank spreads starting at 0.0 pips</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-vantage-orange font-bold">✓</span>
+                <span>Low commission from $3 per lot per side</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-vantage-orange font-bold">✓</span>
+                <span>Minimum deposit from $50 USD</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-vantage-orange font-bold">✓</span>
+                <span>Expert Advisors (EAs) & scalping supported</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+             target="_blank"
+             rel="noopener noreferrer sponsored"
+             class="mt-8 w-full inline-flex items-center justify-center py-4 px-5 rounded-xl bg-vantage-orange hover:bg-vantage-orangeHover text-white font-bold text-sm shadow-lg shadow-vantage-orange/25 transition-all">
+            Open Raw ECN Account
+          </a>
+        </div>
+
+        <!-- Pro ECN -->
+        <div class="rounded-2xl bg-navy-800/70 border border-slate-800 p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-400 text-xs font-semibold">High Volume</span>
+              <span class="text-xs text-slate-400">Pro Liquidity</span>
+            </div>
+            <h3 class="font-display text-2xl font-bold text-white">Pro ECN</h3>
+            <p class="text-sm text-slate-400 mt-1">Tailored for experienced, high-volume traders requiring reduced commissions.</p>
+            
+            <div class="my-6 py-4 border-y border-slate-800 flex items-baseline justify-between">
+              <span class="text-sm text-slate-400">Spreads From</span>
+              <span class="font-display text-2xl font-bold text-white">0.0 Pips</span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-300">
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>Ultra-low commission from $1.50 per lot per side</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>Deep institutional liquidity pools</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>Dedicated account manager support</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400">✓</span>
+                <span>Free VPS hosting eligibility</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+             target="_blank"
+             rel="noopener noreferrer sponsored"
+             class="mt-8 w-full inline-flex items-center justify-center py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-sm transition-all">
+            Open Pro ECN Account
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO GET STARTED (3 STEPS) -->
+  <section class="py-16 bg-navy-950/50 border-b border-slate-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Simple 3-Step Registration Process</h2>
+        <p class="text-sm text-slate-400 mt-2">Complete your digital onboarding on the official Vantage platform in minutes.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-navy-800/60 border border-slate-800">
+          <div class="w-9 h-9 rounded-lg bg-vantage-orange text-white font-bold flex items-center justify-center mb-4">1</div>
+          <h3 class="font-display font-bold text-lg text-white">Register Online</h3>
+          <p class="text-sm text-slate-400 mt-1.5">Click any signup button on this page to open the official Vantage registration portal with invite code <span class="text-slate-200 font-mono">kG7AN9yd</span>.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-800/60 border border-slate-800">
+          <div class="w-9 h-9 rounded-lg bg-vantage-orange text-white font-bold flex items-center justify-center mb-4">2</div>
+          <h3 class="font-display font-bold text-lg text-white">Complete KYC Verification</h3>
+          <p class="text-sm text-slate-400 mt-1.5">Upload a valid government-issued ID and proof of address for fast, compliant identity verification.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-navy-800/60 border border-slate-800">
+          <div class="w-9 h-9 rounded-lg bg-vantage-orange text-white font-bold flex items-center justify-center mb-4">3</div>
+          <h3 class="font-display font-bold text-lg text-white">Fund & Access Platform</h3>
+          <p class="text-sm text-slate-400 mt-1.5">Explore the demo environment first or fund your verified account via supported payment methods to access MT4/MT5.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+           target="_blank"
+           rel="noopener noreferrer sponsored"
+           class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-vantage-orange hover:bg-vantage-orangeHover text-white font-bold text-base shadow-lg shadow-vantage-orange/25 transition-all">
+          <span>Start Your Registration on Vantage</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION SECTION -->
+  <section id="faq" class="py-16 sm:py-24 border-b border-slate-800/70">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-xs font-semibold uppercase tracking-widest text-vantage-orange">Common Questions</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-2">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-4" id="faqContainer">
+        <!-- FAQ 1 -->
+        <div class="rounded-2xl bg-navy-800/70 border border-slate-800 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:bg-slate-800/50 transition-colors">
+            <span>What is the relationship between this website and Vantage?</span>
+            <span class="text-vantage-orange text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="hidden px-6 pb-5 text-sm text-slate-400 leading-relaxed border-t border-slate-800/70 pt-3">
+            This portal is operated by an independent authorized affiliate / introducing partner of Vantage (Affiliate ID: <code class="text-slate-200">MzIzNjE0MjI=</code>, Invite Code: <code class="text-slate-200">kG7AN9yd</code>). We provide onboarding guidance and educational resources. When you register through our links, you open your account directly with the regulated Vantage entity and we may receive a referral commission at zero extra cost to you.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="rounded-2xl bg-navy-800/70 border border-slate-800 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:bg-slate-800/50 transition-colors">
+            <span>Is trading regulated and compliant for residents in India?</span>
+            <span class="text-vantage-orange text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="hidden px-6 pb-5 text-sm text-slate-400 leading-relaxed border-t border-slate-800/70 pt-3">
+            Users in India are strictly responsible for ensuring that their trading activities and cross-border remittances comply with applicable Indian laws, including the Foreign Exchange Management Act (FEMA) and Reserve Bank of India (RBI) Liberalised Remittance Scheme (LRS) guidelines. Leveraged derivatives and OTC forex trading are subject to local regulatory restrictions; please consult a qualified legal or tax advisor before participating.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="rounded-2xl bg-navy-800/70 border border-slate-800 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:bg-slate-800/50 transition-colors">
+            <span>Can I test the platform with a Demo Account before depositing funds?</span>
+            <span class="text-vantage-orange text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="hidden px-6 pb-5 text-sm text-slate-400 leading-relaxed border-t border-slate-800/70 pt-3">
+            Yes. Once you register through the Vantage portal, you can open a free virtual Demo Account on MetaTrader 4 or MetaTrader 5 to familiarize yourself with order execution, spreads, and risk management tools before committing real capital.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="rounded-2xl bg-navy-800/70 border border-slate-800 overflow-hidden">
+          <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-white hover:bg-slate-800/50 transition-colors">
+            <span>How is my Name and Phone Number used when I submit the callback form?</span>
+            <span class="text-vantage-orange text-xl font-bold transition-transform">+</span>
+          </button>
+          <div class="hidden px-6 pb-5 text-sm text-slate-400 leading-relaxed border-t border-slate-800/70 pt-3">
+            Your Name and Phone Number are securely recorded solely for the purpose of providing free account setup and platform onboarding assistance as requested. We never sell, rent, or distribute your contact information to third-party marketers. You may request deletion of your data at any time.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPREHENSIVE GOOGLE ADS COMPLIANT FOOTER -->
+  <footer class="bg-navy-950 text-slate-400 pt-14 pb-10 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      
+      <!-- Top Footer Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-800/80">
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-vantage-orange flex items-center justify-center text-white font-bold">V</div>
+            <span class="font-display font-bold text-base text-white">VantageAccess Partner Portal</span>
+          </div>
+          <p class="leading-relaxed text-slate-400">
+            Independent educational and onboarding portal operated by an authorized Vantage Affiliate Partner (Affiliate ID: <span class="text-slate-300 font-mono">MzIzNjE0MjI=</span>). This website is not owned, operated, or maintained by Vantage Global Prime or any of its corporate affiliates.
+          </p>
+          <div class="pt-1">
+            <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd"
+               target="_blank"
+               rel="noopener noreferrer sponsored"
+               class="inline-flex items-center gap-1.5 text-vantage-orange hover:text-amber-400 font-semibold">
+              <span>Official Account Signup Link (Invite: kG7AN9yd)</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5">
+          <h4 class="text-white font-semibold uppercase tracking-wider text-xs">Legal & Compliance Policies</h4>
+          <ul class="space-y-2">
+            <li><button type="button" onclick="openPolicyModal('privacy')" class="hover:text-white transition-colors">Privacy Policy</button></li>
+            <li><button type="button" onclick="openPolicyModal('terms')" class="hover:text-white transition-colors">Terms & Conditions</button></li>
+            <li><button type="button" onclick="openPolicyModal('risk')" class="hover:text-white transition-colors">Risk Disclosure Statement</button></li>
+            <li><button type="button" onclick="openPolicyModal('affiliate')" class="hover:text-white transition-colors">Affiliate & Regulatory Disclaimer</button></li>
+            <li><button type="button" onclick="openPolicyModal('contact')" class="hover:text-white transition-colors">Contact & Data Deletion Request</button></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5">
+          <h4 class="text-white font-semibold uppercase tracking-wider text-xs">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#features" class="hover:text-white transition-colors">Trading Platforms (MT4/MT5)</a></li>
+            <li><a href="#accounts" class="hover:text-white transition-colors">Account Types Comparison</a></li>
+            <li><a href="#faq" class="hover:text-white transition-colors">Frequently Asked Questions</a></li>
+            <li>
+              <button type="button" onclick="openSheetSetupModal()" class="text-amber-400/90 hover:text-amber-300 transition-colors inline-flex items-center gap-1">
+                <span>⚙ Google Sheets Lead Setup</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Detailed Google Ads Financial Risk & Jurisdiction Disclosures -->
+      <div class="space-y-4 text-[11px] leading-relaxed text-slate-400/90">
+        <p>
+          <strong class="text-slate-200">HIGH-RISK INVESTMENT WARNING:</strong> Trading foreign exchange (Forex) and Contracts for Difference (CFDs) on margin carries a high level of risk and may not be suitable for all investors. Leverage can work both to your advantage and disadvantage. Before deciding to trade leveraged products, you should carefully consider your investment objectives, level of experience, and risk appetite. There is a possibility that you could sustain a loss of some or all of your initial investment; therefore, you should not invest money that you cannot afford to lose.
+        </p>
+        <p>
+          <strong class="text-slate-200">NO INVESTMENT ADVICE & AFFILIATE DISCLOSURE:</strong> All content, tools, and onboarding assistance provided on this website are strictly for general informational and educational purposes only and do not constitute financial, investment, legal, or tax advice. This site is operated by an independent affiliate partner and receives compensation from Vantage when referred users open and fund an account via our affiliate links.
+        </p>
+        <p>
+          <strong class="text-slate-200">REGULATORY & JURISDICTION NOTICE (INDIA):</strong> The information on this site is not directed at residents of any jurisdiction where such distribution or use would be contrary to local law or regulation (including the United States, OFAC-sanctioned jurisdictions, or restricted financial markets). Residents of India must ensure full compliance with the Reserve Bank of India (RBI) and Foreign Exchange Management Act (FEMA) guidelines prior to engaging in any cross-border financial transactions.
+        </p>
+      </div>
+
+      <div class="pt-4 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-slate-500">
+        <p>© <span id="currentYear"></span> VantageAccess Independent Partner Portal. All rights reserved.</p>
+        <p>Partner Invite Code: <span class="text-slate-400 font-mono">kG7AN9yd</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LEGAL & POLICY MODAL (Privacy Policy, Terms, Risk Disclosure, Affiliate Disclaimer, Contact) -->
+  <div id="policyModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-navy-800 border border-slate-700 rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="px-6 py-4 border-b border-slate-700 flex items-center justify-between">
+        <h3 id="policyModalTitle" class="font-display text-lg font-bold text-white">Policy Document</h3>
+        <button type="button" onclick="closePolicyModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-700 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      
+      <!-- Policy Quick Tabs -->
+      <div class="px-6 py-2.5 bg-navy-900/80 border-b border-slate-800 flex items-center gap-2 overflow-x-auto text-xs">
+        <button type="button" onclick="openPolicyModal('privacy')" id="tab-privacy" class="px-3 py-1.5 rounded-lg font-medium whitespace-nowrap transition-colors">Privacy Policy</button>
+        <button type="button" onclick="openPolicyModal('terms')" id="tab-terms" class="px-3 py-1.5 rounded-lg font-medium whitespace-nowrap transition-colors">Terms & Conditions</button>
+        <button type="button" onclick="openPolicyModal('risk')" id="tab-risk" class="px-3 py-1.5 rounded-lg font-medium whitespace-nowrap transition-colors">Risk Disclosure</button>
+        <button type="button" onclick="openPolicyModal('affiliate')" id="tab-affiliate" class="px-3 py-1.5 rounded-lg font-medium whitespace-nowrap transition-colors">Affiliate Disclosure</button>
+        <button type="button" onclick="openPolicyModal('contact')" id="tab-contact" class="px-3 py-1.5 rounded-lg font-medium whitespace-nowrap transition-colors">Contact Us</button>
+      </div>
+
+      <div id="policyModalBody" class="p-6 overflow-y-auto space-y-4 text-sm text-slate-300 leading-relaxed">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <div class="px-6 py-3.5 border-t border-slate-700 flex justify-end">
+        <button type="button" onclick="closePolicyModal()" class="px-5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-xs font-semibold">
+          Close Window
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOOGLE SHEETS SETUP & PARTNER LEAD LOG MODAL (For the Affiliate Owner) -->
+  <div id="sheetSetupModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-navy-800 border border-slate-700 rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl">
+      <div class="px-6 py-4 border-b border-slate-700 flex items-center justify-between">
+        <div>
+          <h3 class="font-display text-lg font-bold text-white">Google Sheets Integration & Saved Leads</h3>
+          <p class="text-xs text-slate-400">Connect your Google Sheet Web App URL to automatically save Name & Phone submissions.</p>
+        </div>
+        <button type="button" onclick="closeSheetSetupModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-700">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-5 text-xs text-slate-300">
+        <!-- Web App URL Config -->
+        <div class="p-4 rounded-xl bg-navy-900 border border-slate-700 space-y-3">
+          <label for="sheetUrlInput" class="block font-semibold text-white text-sm">1. Paste Google Apps Script Web App URL</label>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input type="url"
+                   id="sheetUrlInput"
+                   placeholder="https://script.google.com/macros/s/AKfycb.../exec"
+                   class="flex-1 px-3.5 py-2.5 rounded-xl bg-navy-800 border border-slate-600 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-vantage-orange" />
+            <button type="button" onclick="saveSheetUrl()" class="px-4 py-2.5 rounded-xl bg-vantage-orange hover:bg-vantage-orangeHover text-white font-semibold shrink-0">
+              Save URL
+            </button>
+          </div>
+          <p id="sheetUrlStatus" class="text-[11px] text-emerald-400 hidden">Saved! Form submissions will now be posted directly to your Google Sheet.</p>
+        </div>
+
+        <!-- Ready-to-copy Google Apps Script -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold text-white text-sm">2. Google Apps Script Code (Paste in Extensions → Apps Script)</span>
+            <button type="button" onclick="copyAppsScript()" id="copyScriptBtn" class="px-3 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-medium">
+              Copy Script
+            </button>
+          </div>
+          <pre id="appsScriptCode" class="p-3.5 rounded-xl bg-navy-950 border border-slate-800 text-[11px] font-mono text-amber-300 overflow-x-auto leading-relaxed">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["Timestamp", "Full Name", "Phone Number", "Source"]);
+  }
+  var data = JSON.parse(e.postData.contents);
+  sheet.appendRow([
+    new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
+    data.name || "",
+    "'" + (data.phone || ""),
+    data.source || "Vantage India Landing Page"
+  ]);
+  return ContentService
+    .createTextOutput(JSON.stringify({ status: "success" }))
+    .setMimeType(ContentService.MimeType.JSON);
+}</pre>
+          <p class="text-[11px] text-slate-400">
+            Deploy as <strong>Web App</strong> → Execute as: <strong>Me</strong> → Who has access: <strong>Anyone</strong> → Copy the Web App URL and paste it above (or hardcode it in <code>DEFAULT_GOOGLE_SHEETS_URL</code> in the HTML).
+          </p>
+        </div>
+
+        <!-- Local Backup Lead Table -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold text-white text-sm">Recent Leads (Local Backup Log)</span>
+            <button type="button" onclick="clearLocalLeads()" class="text-rose-400 hover:underline">Clear Log</button>
+          </div>
+          <div class="rounded-xl border border-slate-700 overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-navy-900 text-slate-400">
+                <tr>
+                  <th class="py-2 px-3">Date/Time</th>
+                  <th class="py-2 px-3">Name</th>
+                  <th class="py-2 px-3">Phone</th>
+                </tr>
+              </thead>
+              <tbody id="localLeadsTableBody" class="divide-y divide-slate-800 bg-navy-900/40">
+                <tr>
+                  <td colspan="3" class="py-3 px-3 text-center text-slate-500">No leads submitted yet.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-6 py-3.5 border-t border-slate-700 flex justify-end">
+        <button type="button" onclick="closeSheetSetupModal()" class="px-5 py-2 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-xs font-semibold">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION JAVASCRIPT -->
+  <script>
+    // =========================================================================
+    // CONFIGURATION: Paste your Google Apps Script Web App URL below once deployed
+    // =========================================================================
+    const DEFAULT_GOOGLE_SHEETS_URL = "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+
+    // Set current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Helper to get active Google Sheets URL (either hardcoded or saved via Setup Modal)
+    function getGoogleSheetsUrl() {
+      const saved = localStorage.getItem('vantage_partner_sheet_url');
+      if (saved && saved.startsWith('https://')) return saved;
+      if (DEFAULT_GOOGLE_SHEETS_URL && DEFAULT_GOOGLE_SHEETS_URL.startsWith('https://')) {
+        return DEFAULT_GOOGLE_SHEETS_URL;
+      }
+      return '';
+    }
+
+    // Sanitize phone input to digits only
+    const phoneInput = document.getElementById('phoneNumber');
+    phoneInput.addEventListener('input', function () {
+      this.value = this.value.replace(/\D/g, '').slice(0, 10);
+    });
+
+    // =========================================================================
+    // LEAD CAPTURE FORM SUBMISSION (Stores to Google Sheets + Local Backup)
+    // =========================================================================
+    const leadForm = document.getElementById('leadCaptureForm');
+    leadForm.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const nameEl = document.getElementById('fullName');
+      const phoneEl = document.getElementById('phoneNumber');
+      const consentEl = document.getElementById('consentCheckbox');
+
+      const nameError = document.getElementById('nameError');
+      const phoneError = document.getElementById('phoneError');
+      const consentError = document.getElementById('consentError');
+
+      // Reset errors
+      nameError.classList.add('hidden');
+      phoneError.classList.add('hidden');
+      consentError.classList.add('hidden');
+
+      const fullName = nameEl.value.trim();
+      const rawPhone = phoneEl.value.trim();
+      let isValid = true;
+
+      if (fullName.length < 2) {
+        nameError.classList.remove('hidden');
+        isValid = false;
+      }
+
+      // Validate 10-digit Indian mobile number (starts with 6, 7, 8, or 9)
+      if (!/^[6-9]\d{9}$/.test(rawPhone)) {
+        phoneError.classList.remove('hidden');
+        isValid = false;
+      }
+
+      if (!consentEl.checked) {
+        consentError.classList.remove('hidden');
+        isValid = false;
+      }
+
+      if (!isValid) return;
+
+      const formattedPhone = '+91 ' + rawPhone;
+      const payload = {
+        name: fullName,
+        phone: formattedPhone,
+        source: 'Vantage India Affiliate Landing Page (Invite: kG7AN9yd)',
+        timestamp: new Date().toISOString()
+      };
+
+      // UI Loading State
+      const submitBtn = document.getElementById('submitLeadBtn');
+      const submitBtnText = document.getElementById('submitBtnText');
+      const submitSpinner = document.getElementById('submitSpinner');
+      submitBtn.disabled = true;
+      submitBtnText.textContent = 'Submitting Request...';
+      submitSpinner.classList.remove('hidden');
+
+      // Save to LocalStorage backup immediately
+      saveLeadLocally(payload);
+
+      // Send POST request to Google Sheets Web App if configured
+      const sheetUrl = getGoogleSheetsUrl();
+      if (sheetUrl) {
+        try {
+          await fetch(sheetUrl, {
+            method: 'POST',
+            mode: 'no-cors', // Required for Google Apps Script Web Apps from static pages
+            headers: {
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+        } catch (err) {
+          console.error('Google Sheets submission error:', err);
+        }
+      } else {
+        console.info('Google Sheets URL not configured yet. Lead stored in localStorage backup:', payload);
+      }
+
+      // Show confirmation state
+      setTimeout(() => {
+        submitBtn.disabled = false;
+        submitBtnText.textContent = 'Request Free Callback & Setup Guide';
+        submitSpinner.classList.add('hidden');
+
+        leadForm.classList.add('hidden');
+        document.getElementById('successSubtext').textContent =
+          `Thank you, ${fullName}! We have recorded your callback request for ${formattedPhone}. You can also proceed directly to open your Vantage account below:`;
+        document.getElementById('formSuccessBox').classList.remove('hidden');
+      }, 500);
+    });
+
+    function resetLeadForm() {
+      leadForm.reset();
+      document.getElementById('formSuccessBox').classList.add('hidden');
+      leadForm.classList.remove('hidden');
+    }
+
+    function saveLeadLocally(lead) {
+      try {
+        const existing = JSON.parse(localStorage.getItem('vantage_partner_leads') || '[]');
+        existing.unshift({
+          time: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
+          name: lead.name,
+          phone: lead.phone
+        });
+        localStorage.setItem('vantage_partner_leads', JSON.stringify(existing.slice(0, 100)));
+      } catch (e) {
+        console.error('Local storage error:', e);
+      }
+    }
+
+    // =========================================================================
+    // FAQ ACCORDION TOGGLE
+    // =========================================================================
+    function toggleFaq(btn) {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('span:last-child');
+      const isHidden = content.classList.contains('hidden');
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.textContent = '−';
+      } else {
+        content.classList.add('hidden');
+        icon.textContent = '+';
+      }
+    }
+
+    // =========================================================================
+    // GOOGLE ADS POLICY PAGES MODAL CONTENT
+    // =========================================================================
+    const POLICY_CONTENT = {
+      privacy: {
+        title: 'Privacy Policy',
+        html: `
+          <p class="text-xs text-slate-400">Last Updated: November 2026</p>
+          <h4 class="font-bold text-white text-base">1. Information We Collect</h4>
+          <p>When you voluntarily submit the onboarding assistance form on this website, we collect only your <strong>Full Name</strong> and <strong>Phone Number</strong>, along with your explicit consent timestamp. We do not collect sensitive financial data, bank account details, or government ID numbers on this website; all KYC and account funding steps occur directly on the official Vantage platform.</p>
+          <h4 class="font-bold text-white text-base">2. How We Use Your Information</h4>
+          <p>Your Name and Phone Number are used strictly to:</p>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Respond to your request for account setup and platform onboarding assistance via phone call or WhatsApp.</li>
+            <li>Provide educational resources regarding MetaTrader 4, MetaTrader 5, and Vantage account features.</li>
+          </ul>
+          <h4 class="font-bold text-white text-base">3. Data Storage & Third-Party Sharing</h4>
+          <p>Submitted contact details are securely stored in our private partner CRM/Google Workspace database. <strong>We never sell, rent, or trade your personal information to third-party data brokers or external marketers.</strong></p>
+          <h4 class="font-bold text-white text-base">4. Cookies & Advertising Attribution</h4>
+          <p>This website may use standard analytics and conversion tracking tags (such as Google Ads conversion cookies) to measure campaign performance. Outbound links to Vantage contain our affiliate attribution parameter (<code>affid=MzIzNjE0MjI=&amp;invitecode=kG7AN9yd</code>).</p>
+          <h4 class="font-bold text-white text-base">5. Your Privacy Rights & Data Deletion</h4>
+          <p>You have the right to access, correct, or request permanent deletion of your contact information at any time by contacting us through the Contact tab.</p>
+        `
+      },
+      terms: {
+        title: 'Terms & Conditions',
+        html: `
+          <h4 class="font-bold text-white text-base">1. Acceptance of Terms</h4>
+          <p>By accessing and using this website, you acknowledge that you have read, understood, and agreed to these Terms & Conditions and our Risk Disclosure Statement.</p>
+          <h4 class="font-bold text-white text-base">2. Independent Partner Status</h4>
+          <p>This website is operated by an independent affiliate partner / introducing broker and is not the official corporate website of Vantage. All trademarks, logos, and platform names (MetaTrader 4, MetaTrader 5, Vantage) belong to their respective owners.</p>
+          <h4 class="font-bold text-white text-base">3. Informational & Educational Purpose Only</h4>
+          <p>Nothing on this website constitutes financial, investment, legal, or tax advice, nor a solicitation or recommendation to buy or sell any financial instrument. You are solely responsible for your own trading decisions.</p>
+          <h4 class="font-bold text-white text-base">4. Eligibility & Local Law Compliance</h4>
+          <p>You confirm that you are at least 18 years of age and that accessing financial trading platforms is permitted under the laws of your jurisdiction.</p>
+        `
+      },
+      risk: {
+        title: 'Risk Disclosure Statement',
+        html: `
+          <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs">
+            <strong>Important Notice:</strong> Leveraged trading involves substantial risk of loss and is not appropriate for every investor.
+          </div>
+          <h4 class="font-bold text-white text-base">1. High Risk of Leverage</h4>
+          <p>Contracts for Difference (CFDs) and foreign exchange products are complex instruments traded on margin. A relatively small market movement can lead to a proportionately larger movement in the value of your position, which can result in rapid losses exceeding your initial deposit.</p>
+          <h4 class="font-bold text-white text-base">2. No Guarantee of Returns</h4>
+          <p>Past performance of any trading strategy, indicator, or market is not indicative of future results. Neither Vantage nor this independent affiliate portal guarantees profits or protection against losses.</p>
+          <h4 class="font-bold text-white text-base">3. Market Volatility & Execution Risk</h4>
+          <p>During periods of high market volatility or illiquidity, spreads may widen and orders may experience slippage. Always utilize proper risk management practices, including Stop-Loss orders and demo account testing.</p>
+        `
+      },
+      affiliate: {
+        title: 'Affiliate & Regulatory Disclaimer',
+        html: `
+          <h4 class="font-bold text-white text-base">1. Affiliate Compensation Disclosure</h4>
+          <p>In compliance with advertising transparency guidelines, please be advised that this website is an independent affiliate portal (Affiliate ID: <code>MzIzNjE0MjI=</code>, Invite Code: <code>kG7AN9yd</code>). When you click on links on this page and open an account with Vantage, we may receive a referral commission from the broker at no additional cost or spread markup to you.</p>
+          <h4 class="font-bold text-white text-base">2. Regulatory Compliance Notice for India</h4>
+          <p>This website is intended solely for informational purposes. Residents of India are reminded that cross-border remittances and foreign exchange / derivatives trading are governed by the Foreign Exchange Management Act (FEMA) and Reserve Bank of India (RBI) regulations. Users must ensure full compliance with all applicable domestic regulations before opening or funding an account.</p>
+        `
+      },
+      contact: {
+        title: 'Contact & Data Deletion Support',
+        html: `
+          <h4 class="font-bold text-white text-base">Independent Partner Support Desk</h4>
+          <p>For questions regarding account onboarding, callback requests, or to request removal of your phone number from our callback list, please reach out using the details below:</p>
+          <div class="p-4 rounded-xl bg-navy-900 border border-slate-700 space-y-2 text-xs">
+            <p><strong class="text-white">Portal Operator:</strong> VantageAccess Independent Partner (India)</p>
+            <p><strong class="text-white">Partner Invite Code:</strong> <span class="font-mono text-amber-400">kG7AN9yd</span></p>
+            <p><strong class="text-white">Support Hours:</strong> Monday – Friday, 9:30 AM – 7:30 PM IST</p>
+            <p><strong class="text-white">Direct Broker Account Portal:</strong> <a href="https://www.vantagemarkets.com/open-live-account/?affid=MzIzNjE0MjI=&invitecode=kG7AN9yd" target="_blank" rel="noopener noreferrer sponsored" class="text-vantage-orange underline">vantagemarkets.com/open-live-account</a></p>
+          </div>
+          <p class="text-xs text-slate-400">Note: For technical account issues, deposits, or withdrawals on an existing Vantage account, please contact Vantage official 24/5 client support directly inside your Vantage Client Portal.</p>
+        `
+      }
+    };
+
+    function openPolicyModal(type) {
+      const data = POLICY_CONTENT[type] || POLICY_CONTENT.privacy;
+      document.getElementById('policyModalTitle').textContent = data.title;
+      document.getElementById('policyModalBody').innerHTML = data.html;
+
+      // Update active tab styling
+      ['privacy', 'terms', 'risk', 'affiliate', 'contact'].forEach(key => {
+        const tab = document.getElementById('tab-' + key);
+        if (key === type) {
+          tab.className = 'px-3 py-1.5 rounded-lg font-semibold whitespace-nowrap bg-vantage-orange text-white';
+        } else {
+          tab.className = 'px-3 py-1.5 rounded-lg font-medium whitespace-nowrap text-slate-400 hover:text-white hover:bg-slate-800';
+        }
+      });
+
+      document.getElementById('policyModal').classList.remove('hidden');
+    }
+
+    function closePolicyModal() {
+      document.getElementById('policyModal').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // GOOGLE SHEETS SETUP & LOCAL LEAD VIEWER MODAL
+    // =========================================================================
+    function openSheetSetupModal() {
+      const currentUrl = getGoogleSheetsUrl();
+      document.getElementById('sheetUrlInput').value = currentUrl;
+      renderLocalLeadsTable();
+      document.getElementById('sheetSetupModal').classList.remove('hidden');
+    }
+
+    function closeSheetSetupModal() {
+      document.getElementById('sheetSetupModal').classList.add('hidden');
+    }
+
+    function saveSheetUrl() {
+      const val = document.getElementById('sheetUrlInput').value.trim();
+      const statusEl = document.getElementById('sheetUrlStatus');
+      if (val && val.startsWith('https://')) {
+        localStorage.setItem('vantage_partner_sheet_url', val);
+        statusEl.textContent = 'Saved! Form submissions will now be sent directly to your Google Sheet.';
+        statusEl.className = 'text-[11px] text-emerald-400';
+        statusEl.classList.remove('hidden');
+      } else {
+        statusEl.textContent = 'Please enter a valid https:// Google Apps Script Web App URL.';
+        statusEl.className = 'text-[11px] text-rose-400';
+        statusEl.classList.remove('hidden');
+      }
+    }
+
+    function copyAppsScript() {
+      const code = document.getElementById('appsScriptCode').textContent;
+      const textarea = document.createElement('textarea');
+      textarea.value = code;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+
+      const btn = document.getElementById('copyScriptBtn');
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = 'Copy Script'; }, 2000);
+    }
+
+    function renderLocalLeadsTable() {
+      const tbody = document.getElementById('localLeadsTableBody');
+      const leads = JSON.parse(localStorage.getItem('vantage_partner_leads') || '[]');
+      if (!leads.length) {
+        tbody.innerHTML = '<tr><td colspan="3" class="py-3 px-3 text-center text-slate-500">No leads submitted yet.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = leads.map(l => `
+        <tr>
+          <td class="py-2 px-3 text-slate-400">${escapeHtml(l.time)}</td>
+          <td class="py-2 px-3 text-white font-medium">${escapeHtml(l.name)}</td>
+          <td class="py-2 px-3 text-amber-300 font-mono">${escapeHtml(l.phone)}</td>
+        </tr>
+      `).join('');
+    }
+
+    function clearLocalLeads() {
+      localStorage.removeItem('vantage_partner_leads');
+      renderLocalLeadsTable();
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    // Close modals on Escape key or backdrop click
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closePolicyModal();
+        closeSheetSetupModal();
+      }
+    });
+  </script>
+</body>
+</html>
